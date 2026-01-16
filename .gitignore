@@ -1,0 +1,70 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv/
+venv/
+.Python
+
+# Installer files
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Kivy
+.kivy/
+.kivy/logs/
+
+# Database
+mobile/data/finbrain.db
+*.sqlite3
+
+# Logs
+*.log
+
+# Secrets
+*.pem
+*.key
+
+# Others
+__pycache__/
+*.pyc
+
+# Local env
+.env.local
+
+# Ignore built Android/iOS artifacts
+bin/
+obj/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
